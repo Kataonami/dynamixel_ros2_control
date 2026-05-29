@@ -1,0 +1,39 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/siel/dynamixel_ros2_control/build/my_dxl_velocity_cpp
+-- Install configuration: ""
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/launch
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/launch/bringup.launch.py
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/config
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/config/controllers.yaml
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/urdf
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/urdf/single_xh540_ros2_control.urdf.xacro
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/ament_index/resource_index/package_run_dependencies/my_dxl_velocity_cpp
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/ament_index/resource_index/parent_prefix_path/my_dxl_velocity_cpp
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/environment/ament_prefix_path.sh
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/environment/ament_prefix_path.dsv
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/environment/path.sh
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/environment/path.dsv
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/local_setup.bash
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/local_setup.sh
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/local_setup.zsh
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/local_setup.dsv
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/package.dsv
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/ament_index/resource_index/packages/my_dxl_velocity_cpp
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/cmake/my_dxl_velocity_cppConfig.cmake
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/cmake/my_dxl_velocity_cppConfig-version.cmake
+-- Installing: /home/siel/dynamixel_ros2_control/install/my_dxl_velocity_cpp/share/my_dxl_velocity_cpp/package.xml

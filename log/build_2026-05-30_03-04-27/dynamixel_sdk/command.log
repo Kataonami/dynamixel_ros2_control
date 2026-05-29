@@ -1,0 +1,4 @@
+Invoking command in '/home/siel/dynamixel_ros2_control/build/dynamixel_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/siel/dynamixel_ros2_control/build/dynamixel_sdk -- -j32 -l32
+Invoked command in '/home/siel/dynamixel_ros2_control/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/siel/dynamixel_ros2_control/build/dynamixel_sdk -- -j32 -l32
+Invoking command in '/home/siel/dynamixel_ros2_control/build/dynamixel_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/siel/dynamixel_ros2_control/build/dynamixel_sdk
+Invoked command in '/home/siel/dynamixel_ros2_control/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/siel/dynamixel_ros2_control/build/dynamixel_sdk

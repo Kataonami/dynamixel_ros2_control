@@ -1,0 +1,342 @@
+[0.000000] (-) TimerEvent: {}
+[0.000065] (-) JobUnselected: {'identifier': 'dynamixel_hardware_interface'}
+[0.000124] (-) JobUnselected: {'identifier': 'dynamixel_interfaces'}
+[0.000133] (-) JobUnselected: {'identifier': 'dynamixel_sdk'}
+[0.000141] (-) JobUnselected: {'identifier': 'dynamixel_sdk_custom_interfaces'}
+[0.000147] (-) JobUnselected: {'identifier': 'dynamixel_sdk_examples'}
+[0.000226] (my_dynamixel_description) JobQueued: {'identifier': 'my_dynamixel_description', 'dependencies': OrderedDict([('dynamixel_interfaces', '/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces'), ('dynamixel_sdk', '/home/siel/dynamixel_ros2_control/install/dynamixel_sdk'), ('dynamixel_hardware_interface', '/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface')])}
+[0.000480] (my_dynamixel_description) JobStarted: {'identifier': 'my_dynamixel_description'}
+[0.006406] (my_dynamixel_description) JobProgress: {'identifier': 'my_dynamixel_description', 'progress': 'cmake'}
+[0.006631] (my_dynamixel_description) JobProgress: {'identifier': 'my_dynamixel_description', 'progress': 'build'}
+[0.006978] (my_dynamixel_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/siel/dynamixel_ros2_control/build/my_dynamixel_description', '--', '-j32', '-l32'], 'cwd': '/home/siel/dynamixel_ros2_control/build/my_dynamixel_description', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/siel/dynamixel_ros2_control'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'siel'), ('LC_TIME', 'ja_JP.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/lib:/opt/openrobots/lib:/home/siel/.local/lib:/home/siel/.local/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/siel'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/siel/dynamixel_ros2_control/src'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-a4f25521-1.12-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'ja_JP.UTF-8'), ('MANAGERPID', '3108'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '3372'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5379'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('COLCON_PREFIX_PATH', '/home/siel/dynamixel_ros2_control/install'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'siel'), ('JOURNAL_STREAM', '8:30920'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/openrobots/lib/pkgconfig:'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'siel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/siel/.local/bin:/home/siel/.codex/tmp/arg0/codex-arg0rMbdN3:/opt/openrobots/bin:/opt/ros/humble/bin:/home/siel/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/MATLAB/R2025a/bin:/home/siel/.vscode/extensions/openai.chatgpt-26.5519.32039-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/Tellurium:@/tmp/.ICE-unix/3345,unix/Tellurium:/tmp/.ICE-unix/3345'), ('INVOCATION_ID', 'eade4c31e9c14c78b67c5a3730902d8d'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ja_JP.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ja_JP.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '16'), ('AMENT_PREFIX_PATH', '/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ja_JP.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:914eea8f-7b09-4101-8955-362a87647046'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e74d5-9bee-7ae0-9d12-0ca689dd3bcb'), ('LC_MEASUREMENT', 'ja_JP.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ja_JP.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/siel/dynamixel_ros2_control/build/my_dynamixel_description'), ('VSCODE_CLI', '1'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/siel/.config/Code/CachedData/0958016b2af9f09bb4257e0df4a95e2f90590f9f'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ja_JP.UTF-8'), ('LC_PAPER', 'ja_JP.UTF-8'), ('CPATH', '/home/siel/.local/include:/home/siel/.local/include:'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('CMAKE_PREFIX_PATH', '/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/opt/openrobots:/home/siel/.local:/home/siel/.local:/opt/ros/humble'), ('VSCODE_PID', '5288')]), 'shell': False}
+[0.024347] (my_dynamixel_description) CommandEnded: {'returncode': 0}
+[0.024957] (my_dynamixel_description) JobProgress: {'identifier': 'my_dynamixel_description', 'progress': 'install'}
+[0.028834] (my_dynamixel_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/siel/dynamixel_ros2_control/build/my_dynamixel_description'], 'cwd': '/home/siel/dynamixel_ros2_control/build/my_dynamixel_description', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/siel/dynamixel_ros2_control'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'siel'), ('LC_TIME', 'ja_JP.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'x11'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/lib:/opt/openrobots/lib:/home/siel/.local/lib:/home/siel/.local/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/siel'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/siel/dynamixel_ros2_control/src'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-a4f25521-1.12-main.sock'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'ja_JP.UTF-8'), ('MANAGERPID', '3108'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '3372'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5379'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('COLCON_PREFIX_PATH', '/home/siel/dynamixel_ros2_control/install'), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'siel'), ('JOURNAL_STREAM', '8:30920'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/openrobots/lib/pkgconfig:'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'siel'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/siel/.local/bin:/home/siel/.codex/tmp/arg0/codex-arg0rMbdN3:/opt/openrobots/bin:/opt/ros/humble/bin:/home/siel/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/MATLAB/R2025a/bin:/home/siel/.vscode/extensions/openai.chatgpt-26.5519.32039-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/Tellurium:@/tmp/.ICE-unix/3345,unix/Tellurium:/tmp/.ICE-unix/3345'), ('INVOCATION_ID', 'eade4c31e9c14c78b67c5a3730902d8d'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ja_JP.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ja_JP.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '16'), ('AMENT_PREFIX_PATH', '/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ja_JP.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:914eea8f-7b09-4101-8955-362a87647046'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e74d5-9bee-7ae0-9d12-0ca689dd3bcb'), ('LC_MEASUREMENT', 'ja_JP.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ja_JP.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/siel/dynamixel_ros2_control/build/my_dynamixel_description'), ('VSCODE_CLI', '1'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/siel/.config/Code/CachedData/0958016b2af9f09bb4257e0df4a95e2f90590f9f'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ja_JP.UTF-8'), ('LC_PAPER', 'ja_JP.UTF-8'), ('CPATH', '/home/siel/.local/include:/home/siel/.local/include:'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('CMAKE_PREFIX_PATH', '/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/opt/openrobots:/home/siel/.local:/home/siel/.local:/opt/ros/humble'), ('VSCODE_PID', '5288')]), 'shell': False}
+[0.031650] (my_dynamixel_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.031777] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/config\n'}
+[0.031805] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/config/controllers.yaml\n'}
+[0.031864] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/launch\n'}
+[0.032008] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/launch/__pycache__\n'}
+[0.032033] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/launch/__pycache__/bringup.launch.cpython-310.pyc\n'}
+[0.032055] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/launch/bringup.launch.py\n'}
+[0.032074] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/urdf\n'}
+[0.032093] (my_dynamixel_description) StdoutLine: {'line': b'-- Installing: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/urdf/my_dynamixel.urdf.xacro\n'}
+[0.032111] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/README.md\n'}
+[0.032129] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/ament_index/resource_index/package_run_dependencies/my_dynamixel_description\n'}
+[0.032147] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/ament_index/resource_index/parent_prefix_path/my_dynamixel_description\n'}
+[0.032165] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/environment/ament_prefix_path.sh\n'}
+[0.032183] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/environment/ament_prefix_path.dsv\n'}
+[0.032199] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/environment/path.sh\n'}
+[0.032217] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/environment/path.dsv\n'}
+[0.032234] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/local_setup.bash\n'}
+[0.032252] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/local_setup.sh\n'}
+[0.032269] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/local_setup.zsh\n'}
+[0.032286] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/local_setup.dsv\n'}
+[0.032303] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/package.dsv\n'}
+[0.032320] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/ament_index/resource_index/packages/my_dynamixel_description\n'}
+[0.032486] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/cmake/my_dynamixel_descriptionConfig.cmake\n'}
+[0.032527] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/cmake/my_dynamixel_descriptionConfig-version.cmake\n'}
+[0.032551] (my_dynamixel_description) StdoutLine: {'line': b'-- Up-to-date: /home/siel/dynamixel_ros2_control/install/my_dynamixel_description/share/my_dynamixel_description/package.xml\n'}
+[0.099791] (-) TimerEvent: {}
+[0.199908] (-) TimerEvent: {}
+[0.300032] (-) TimerEvent: {}
+[0.400152] (-) TimerEvent: {}
+[0.500271] (-) TimerEvent: {}
+[0.600388] (-) TimerEvent: {}
+[0.700510] (-) TimerEvent: {}
+[0.800636] (-) TimerEvent: {}
+[0.900737] (-) TimerEvent: {}
+[1.000844] (-) TimerEvent: {}
+[1.100948] (-) TimerEvent: {}
+[1.201053] (-) TimerEvent: {}
+[1.301150] (-) TimerEvent: {}
+[1.401248] (-) TimerEvent: {}
+[1.501344] (-) TimerEvent: {}
+[1.601449] (-) TimerEvent: {}
+[1.701550] (-) TimerEvent: {}
+[1.801651] (-) TimerEvent: {}
+[1.901745] (-) TimerEvent: {}
+[2.001853] (-) TimerEvent: {}
+[2.101934] (-) TimerEvent: {}
+[2.202001] (-) TimerEvent: {}
+[2.302085] (-) TimerEvent: {}
+[2.402194] (-) TimerEvent: {}
+[2.502295] (-) TimerEvent: {}
+[2.602396] (-) TimerEvent: {}
+[2.702485] (-) TimerEvent: {}
+[2.802554] (-) TimerEvent: {}
+[2.902623] (-) TimerEvent: {}
+[3.002704] (-) TimerEvent: {}
+[3.102790] (-) TimerEvent: {}
+[3.202871] (-) TimerEvent: {}
+[3.302939] (-) TimerEvent: {}
+[3.403008] (-) TimerEvent: {}
+[3.503097] (-) TimerEvent: {}
+[3.603181] (-) TimerEvent: {}
+[3.703275] (-) TimerEvent: {}
+[3.803359] (-) TimerEvent: {}
+[3.903410] (-) TimerEvent: {}
+[4.003495] (-) TimerEvent: {}
+[4.103567] (-) TimerEvent: {}
+[4.203625] (-) TimerEvent: {}
+[4.303679] (-) TimerEvent: {}
+[4.403761] (-) TimerEvent: {}
+[4.503831] (-) TimerEvent: {}
+[4.603898] (-) TimerEvent: {}
+[4.703951] (-) TimerEvent: {}
+[4.804002] (-) TimerEvent: {}
+[4.904062] (-) TimerEvent: {}
+[5.004127] (-) TimerEvent: {}
+[5.104197] (-) TimerEvent: {}
+[5.204260] (-) TimerEvent: {}
+[5.304306] (-) TimerEvent: {}
+[5.404388] (-) TimerEvent: {}
+[5.504464] (-) TimerEvent: {}
+[5.604543] (-) TimerEvent: {}
+[5.704640] (-) TimerEvent: {}
+[5.804707] (-) TimerEvent: {}
+[5.904777] (-) TimerEvent: {}
+[6.004860] (-) TimerEvent: {}
+[6.104941] (-) TimerEvent: {}
+[6.205025] (-) TimerEvent: {}
+[6.305107] (-) TimerEvent: {}
+[6.405182] (-) TimerEvent: {}
+[6.505261] (-) TimerEvent: {}
+[6.605339] (-) TimerEvent: {}
+[6.705438] (-) TimerEvent: {}
+[6.805519] (-) TimerEvent: {}
+[6.905596] (-) TimerEvent: {}
+[7.005678] (-) TimerEvent: {}
+[7.105759] (-) TimerEvent: {}
+[7.205838] (-) TimerEvent: {}
+[7.305917] (-) TimerEvent: {}
+[7.405991] (-) TimerEvent: {}
+[7.506069] (-) TimerEvent: {}
+[7.606143] (-) TimerEvent: {}
+[7.706213] (-) TimerEvent: {}
+[7.806267] (-) TimerEvent: {}
+[7.906337] (-) TimerEvent: {}
+[8.006408] (-) TimerEvent: {}
+[8.106461] (-) TimerEvent: {}
+[8.206512] (-) TimerEvent: {}
+[8.306582] (-) TimerEvent: {}
+[8.406670] (-) TimerEvent: {}
+[8.506735] (-) TimerEvent: {}
+[8.606794] (-) TimerEvent: {}
+[8.706898] (-) TimerEvent: {}
+[8.806955] (-) TimerEvent: {}
+[8.907052] (-) TimerEvent: {}
+[9.007138] (-) TimerEvent: {}
+[9.107221] (-) TimerEvent: {}
+[9.207287] (-) TimerEvent: {}
+[9.307347] (-) TimerEvent: {}
+[9.407440] (-) TimerEvent: {}
+[9.507511] (-) TimerEvent: {}
+[9.607599] (-) TimerEvent: {}
+[9.707670] (-) TimerEvent: {}
+[9.807730] (-) TimerEvent: {}
+[9.907791] (-) TimerEvent: {}
+[10.007845] (-) TimerEvent: {}
+[10.107909] (-) TimerEvent: {}
+[10.207981] (-) TimerEvent: {}
+[10.308032] (-) TimerEvent: {}
+[10.408083] (-) TimerEvent: {}
+[10.508135] (-) TimerEvent: {}
+[10.608184] (-) TimerEvent: {}
+[10.708263] (-) TimerEvent: {}
+[10.808328] (-) TimerEvent: {}
+[10.908451] (-) TimerEvent: {}
+[11.008537] (-) TimerEvent: {}
+[11.108622] (-) TimerEvent: {}
+[11.208706] (-) TimerEvent: {}
+[11.308808] (-) TimerEvent: {}
+[11.408907] (-) TimerEvent: {}
+[11.508987] (-) TimerEvent: {}
+[11.609071] (-) TimerEvent: {}
+[11.709156] (-) TimerEvent: {}
+[11.809240] (-) TimerEvent: {}
+[11.909343] (-) TimerEvent: {}
+[12.009410] (-) TimerEvent: {}
+[12.109467] (-) TimerEvent: {}
+[12.209536] (-) TimerEvent: {}
+[12.309631] (-) TimerEvent: {}
+[12.409713] (-) TimerEvent: {}
+[12.509806] (-) TimerEvent: {}
+[12.609896] (-) TimerEvent: {}
+[12.709975] (-) TimerEvent: {}
+[12.810055] (-) TimerEvent: {}
+[12.910119] (-) TimerEvent: {}
+[13.010198] (-) TimerEvent: {}
+[13.110296] (-) TimerEvent: {}
+[13.210379] (-) TimerEvent: {}
+[13.310454] (-) TimerEvent: {}
+[13.410541] (-) TimerEvent: {}
+[13.510608] (-) TimerEvent: {}
+[13.610674] (-) TimerEvent: {}
+[13.710741] (-) TimerEvent: {}
+[13.810803] (-) TimerEvent: {}
+[13.910869] (-) TimerEvent: {}
+[14.010972] (-) TimerEvent: {}
+[14.111057] (-) TimerEvent: {}
+[14.211164] (-) TimerEvent: {}
+[14.311262] (-) TimerEvent: {}
+[14.411332] (-) TimerEvent: {}
+[14.511400] (-) TimerEvent: {}
+[14.611469] (-) TimerEvent: {}
+[14.711530] (-) TimerEvent: {}
+[14.811631] (-) TimerEvent: {}
+[14.911740] (-) TimerEvent: {}
+[15.011817] (-) TimerEvent: {}
+[15.111900] (-) TimerEvent: {}
+[15.211982] (-) TimerEvent: {}
+[15.312062] (-) TimerEvent: {}
+[15.412144] (-) TimerEvent: {}
+[15.512225] (-) TimerEvent: {}
+[15.612309] (-) TimerEvent: {}
+[15.712412] (-) TimerEvent: {}
+[15.812520] (-) TimerEvent: {}
+[15.912633] (-) TimerEvent: {}
+[16.012749] (-) TimerEvent: {}
+[16.112841] (-) TimerEvent: {}
+[16.212924] (-) TimerEvent: {}
+[16.313023] (-) TimerEvent: {}
+[16.413140] (-) TimerEvent: {}
+[16.513258] (-) TimerEvent: {}
+[16.613373] (-) TimerEvent: {}
+[16.713447] (-) TimerEvent: {}
+[16.813550] (-) TimerEvent: {}
+[16.913655] (-) TimerEvent: {}
+[17.013755] (-) TimerEvent: {}
+[17.113828] (-) TimerEvent: {}
+[17.213891] (-) TimerEvent: {}
+[17.313952] (-) TimerEvent: {}
+[17.414045] (-) TimerEvent: {}
+[17.514140] (-) TimerEvent: {}
+[17.614228] (-) TimerEvent: {}
+[17.714304] (-) TimerEvent: {}
+[17.814421] (-) TimerEvent: {}
+[17.914538] (-) TimerEvent: {}
+[18.014649] (-) TimerEvent: {}
+[18.114745] (-) TimerEvent: {}
+[18.214843] (-) TimerEvent: {}
+[18.314943] (-) TimerEvent: {}
+[18.415025] (-) TimerEvent: {}
+[18.515127] (-) TimerEvent: {}
+[18.615218] (-) TimerEvent: {}
+[18.715326] (-) TimerEvent: {}
+[18.815444] (-) TimerEvent: {}
+[18.915555] (-) TimerEvent: {}
+[19.015668] (-) TimerEvent: {}
+[19.115776] (-) TimerEvent: {}
+[19.215877] (-) TimerEvent: {}
+[19.315975] (-) TimerEvent: {}
+[19.416070] (-) TimerEvent: {}
+[19.516163] (-) TimerEvent: {}
+[19.616261] (-) TimerEvent: {}
+[19.716344] (-) TimerEvent: {}
+[19.816426] (-) TimerEvent: {}
+[19.916513] (-) TimerEvent: {}
+[20.016597] (-) TimerEvent: {}
+[20.116691] (-) TimerEvent: {}
+[20.216824] (-) TimerEvent: {}
+[20.316947] (-) TimerEvent: {}
+[20.417034] (-) TimerEvent: {}
+[20.517115] (-) TimerEvent: {}
+[20.617200] (-) TimerEvent: {}
+[20.717285] (-) TimerEvent: {}
+[20.817373] (-) TimerEvent: {}
+[20.917444] (-) TimerEvent: {}
+[21.017532] (-) TimerEvent: {}
+[21.117616] (-) TimerEvent: {}
+[21.217701] (-) TimerEvent: {}
+[21.317793] (-) TimerEvent: {}
+[21.417876] (-) TimerEvent: {}
+[21.517965] (-) TimerEvent: {}
+[21.618056] (-) TimerEvent: {}
+[21.718168] (-) TimerEvent: {}
+[21.818269] (-) TimerEvent: {}
+[21.918366] (-) TimerEvent: {}
+[22.018474] (-) TimerEvent: {}
+[22.118573] (-) TimerEvent: {}
+[22.218667] (-) TimerEvent: {}
+[22.318758] (-) TimerEvent: {}
+[22.418848] (-) TimerEvent: {}
+[22.518936] (-) TimerEvent: {}
+[22.619031] (-) TimerEvent: {}
+[22.719131] (-) TimerEvent: {}
+[22.819209] (-) TimerEvent: {}
+[22.919288] (-) TimerEvent: {}
+[23.019385] (-) TimerEvent: {}
+[23.119499] (-) TimerEvent: {}
+[23.219597] (-) TimerEvent: {}
+[23.319682] (-) TimerEvent: {}
+[23.419763] (-) TimerEvent: {}
+[23.519846] (-) TimerEvent: {}
+[23.619935] (-) TimerEvent: {}
+[23.720055] (-) TimerEvent: {}
+[23.820187] (-) TimerEvent: {}
+[23.920287] (-) TimerEvent: {}
+[24.020374] (-) TimerEvent: {}
+[24.120469] (-) TimerEvent: {}
+[24.220583] (-) TimerEvent: {}
+[24.320683] (-) TimerEvent: {}
+[24.420802] (-) TimerEvent: {}
+[24.520932] (-) TimerEvent: {}
+[24.621041] (-) TimerEvent: {}
+[24.721152] (-) TimerEvent: {}
+[24.821260] (-) TimerEvent: {}
+[24.921372] (-) TimerEvent: {}
+[25.021468] (-) TimerEvent: {}
+[25.121572] (-) TimerEvent: {}
+[25.221680] (-) TimerEvent: {}
+[25.321779] (-) TimerEvent: {}
+[25.421867] (-) TimerEvent: {}
+[25.521957] (-) TimerEvent: {}
+[25.622067] (-) TimerEvent: {}
+[25.722153] (-) TimerEvent: {}
+[25.822251] (-) TimerEvent: {}
+[25.922342] (-) TimerEvent: {}
+[26.022431] (-) TimerEvent: {}
+[26.122519] (-) TimerEvent: {}
+[26.222624] (-) TimerEvent: {}
+[26.322737] (-) TimerEvent: {}
+[26.422843] (-) TimerEvent: {}
+[26.522937] (-) TimerEvent: {}
+[26.623027] (-) TimerEvent: {}
+[26.723116] (-) TimerEvent: {}
+[26.823212] (-) TimerEvent: {}
+[26.923315] (-) TimerEvent: {}
+[27.023434] (-) TimerEvent: {}
+[27.123551] (-) TimerEvent: {}
+[27.223661] (-) TimerEvent: {}
+[27.323763] (-) TimerEvent: {}
+[27.423849] (-) TimerEvent: {}
+[27.523936] (-) TimerEvent: {}
+[27.624058] (-) TimerEvent: {}
+[27.724217] (-) TimerEvent: {}
+[27.824350] (-) TimerEvent: {}
+[27.924459] (-) TimerEvent: {}
+[28.024578] (-) TimerEvent: {}
+[28.124704] (-) TimerEvent: {}
+[28.224827] (-) TimerEvent: {}
+[28.324952] (-) TimerEvent: {}
+[28.425072] (-) TimerEvent: {}
+[28.525170] (-) TimerEvent: {}
+[28.625239] (-) TimerEvent: {}
+[28.725311] (-) TimerEvent: {}
+[28.825420] (-) TimerEvent: {}
+[28.925550] (-) TimerEvent: {}
+[29.025679] (-) TimerEvent: {}
+[29.125806] (-) TimerEvent: {}
+[29.225915] (-) TimerEvent: {}
+[29.326020] (-) TimerEvent: {}
+[29.426121] (-) TimerEvent: {}
+[29.526204] (-) TimerEvent: {}
+[29.626298] (-) TimerEvent: {}
+[29.726393] (-) TimerEvent: {}
+[29.826471] (-) TimerEvent: {}
+[29.926567] (-) TimerEvent: {}
+[30.026644] (-) TimerEvent: {}
+[30.030743] (my_dynamixel_description) CommandEnded: {'returncode': 0}
+[30.042347] (my_dynamixel_description) JobEnded: {'identifier': 'my_dynamixel_description', 'rc': 0}
+[30.042676] (-) EventReactorShutdown: {}

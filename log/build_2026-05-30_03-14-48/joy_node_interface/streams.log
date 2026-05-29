@@ -1,0 +1,73 @@
+[0.005s] Invoking command in '/home/siel/dynamixel_ros2_control/build/joy_node_interface': CMAKE_PREFIX_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/opt/openrobots:/home/siel/.local:/home/siel/.local:/opt/ros/humble LD_LIBRARY_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/lib:/opt/openrobots/lib:/home/siel/.local/lib:/home/siel/.local/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/siel/dynamixel_ros2_control/src/joy_node_interface -DCMAKE_INSTALL_PREFIX=/home/siel/dynamixel_ros2_control/install/joy_node_interface
+[0.026s] -- The C compiler identification is GNU 11.4.0
+[0.049s] -- The CXX compiler identification is GNU 11.4.0
+[0.052s] -- Detecting C compiler ABI info
+[0.079s] -- Detecting C compiler ABI info - done
+[0.082s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.082s] -- Detecting C compile features
+[0.082s] -- Detecting C compile features - done
+[0.083s] -- Detecting CXX compiler ABI info
+[0.112s] -- Detecting CXX compiler ABI info - done
+[0.115s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.115s] -- Detecting CXX compile features
+[0.115s] -- Detecting CXX compile features - done
+[0.117s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.182s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.224s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.243s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.246s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.249s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.255s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.261s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.280s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.282s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.320s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.333s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.352s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.356s] -- Looking for pthread.h
+[0.383s] -- Looking for pthread.h - found
+[0.383s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.410s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.410s] -- Found Threads: TRUE  
+[0.432s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.443s] -- Found dynamixel_sdk: 4.0.5 (/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/share/dynamixel_sdk/cmake)
+[0.445s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.483s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.484s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.484s] -- Configured cppcheck include dirs: /home/siel/dynamixel_ros2_control/src/joy_node_interface/include;$<BUILD_INTERFACE:/home/siel/dynamixel_ros2_control/src/joy_node_interface/include>
+[0.484s] -- Configured cppcheck exclude dirs and/or files: 
+[0.484s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.484s] -- Configured cpplint exclude dirs and/or files: 
+[0.484s] -- Added test 'lint_cmake' to check CMake code style
+[0.485s] -- Added test 'uncrustify' to check C / C++ code style
+[0.485s] -- Configured uncrustify additional arguments: 
+[0.485s] -- Added test 'xmllint' to check XML markup files
+[0.485s] -- Configuring done
+[0.489s] -- Generating done
+[0.491s] -- Build files have been written to: /home/siel/dynamixel_ros2_control/build/joy_node_interface
+[0.496s] Invoked command in '/home/siel/dynamixel_ros2_control/build/joy_node_interface' returned '0': CMAKE_PREFIX_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/opt/openrobots:/home/siel/.local:/home/siel/.local:/opt/ros/humble LD_LIBRARY_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/lib:/opt/openrobots/lib:/home/siel/.local/lib:/home/siel/.local/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/siel/dynamixel_ros2_control/src/joy_node_interface -DCMAKE_INSTALL_PREFIX=/home/siel/dynamixel_ros2_control/install/joy_node_interface
+[0.497s] Invoking command in '/home/siel/dynamixel_ros2_control/build/joy_node_interface': CMAKE_PREFIX_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/opt/openrobots:/home/siel/.local:/home/siel/.local:/opt/ros/humble LD_LIBRARY_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/lib:/opt/openrobots/lib:/home/siel/.local/lib:/home/siel/.local/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/siel/dynamixel_ros2_control/build/joy_node_interface -- -j32 -l32
+[0.515s] [ 50%] [32mBuilding CXX object CMakeFiles/joy_node_interface.dir/src/joy_node_interface.cpp.o[0m
+[4.356s] [100%] [32m[1mLinking CXX executable joy_node_interface[0m
+[4.512s] [100%] Built target joy_node_interface
+[4.516s] Invoked command in '/home/siel/dynamixel_ros2_control/build/joy_node_interface' returned '0': CMAKE_PREFIX_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/opt/openrobots:/home/siel/.local:/home/siel/.local:/opt/ros/humble LD_LIBRARY_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/lib:/opt/openrobots/lib:/home/siel/.local/lib:/home/siel/.local/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/siel/dynamixel_ros2_control/build/joy_node_interface -- -j32 -l32
+[4.517s] Invoking command in '/home/siel/dynamixel_ros2_control/build/joy_node_interface': CMAKE_PREFIX_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/opt/openrobots:/home/siel/.local:/home/siel/.local:/opt/ros/humble LD_LIBRARY_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/lib:/opt/openrobots/lib:/home/siel/.local/lib:/home/siel/.local/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/siel/dynamixel_ros2_control/build/joy_node_interface
+[4.520s] -- Install configuration: ""
+[4.520s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/lib/joy_node_interface/joy_node_interface
+[4.521s] -- Set runtime path of "/home/siel/dynamixel_ros2_control/install/joy_node_interface/lib/joy_node_interface/joy_node_interface" to ""
+[4.521s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/ament_index/resource_index/package_run_dependencies/joy_node_interface
+[4.521s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/ament_index/resource_index/parent_prefix_path/joy_node_interface
+[4.521s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/environment/ament_prefix_path.sh
+[4.521s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/environment/ament_prefix_path.dsv
+[4.521s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/environment/path.sh
+[4.521s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/environment/path.dsv
+[4.522s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/local_setup.bash
+[4.522s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/local_setup.sh
+[4.522s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/local_setup.zsh
+[4.522s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/local_setup.dsv
+[4.522s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/package.dsv
+[4.522s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/ament_index/resource_index/packages/joy_node_interface
+[4.522s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/cmake/joy_node_interfaceConfig.cmake
+[4.522s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/cmake/joy_node_interfaceConfig-version.cmake
+[4.522s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_node_interface/share/joy_node_interface/package.xml
+[4.523s] Invoked command in '/home/siel/dynamixel_ros2_control/build/joy_node_interface' returned '0': CMAKE_PREFIX_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk:/home/siel/dynamixel_ros2_control/install/my_dynamixel_description:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_examples:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces:/opt/openrobots:/home/siel/.local:/home/siel/.local:/opt/ros/humble LD_LIBRARY_PATH=/home/siel/dynamixel_ros2_control/install/dynamixel_sdk/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_sdk_custom_interfaces/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_hardware_interface/lib:/home/siel/dynamixel_ros2_control/install/dynamixel_interfaces/lib:/opt/openrobots/lib:/home/siel/.local/lib:/home/siel/.local/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/siel/dynamixel_ros2_control/build/joy_node_interface

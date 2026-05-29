@@ -1,0 +1,72 @@
+[0.006s] Invoking command in '/home/siel/dynamixel_ros2_control/build/joy_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/siel/dynamixel_ros2_control/src/joy_controller -DCMAKE_INSTALL_PREFIX=/home/siel/dynamixel_ros2_control/install/joy_controller
+[0.031s] -- The C compiler identification is GNU 11.4.0
+[0.057s] -- The CXX compiler identification is GNU 11.4.0
+[0.060s] -- Detecting C compiler ABI info
+[0.088s] -- Detecting C compiler ABI info - done
+[0.091s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.091s] -- Detecting C compile features
+[0.091s] -- Detecting C compile features - done
+[0.092s] -- Detecting CXX compiler ABI info
+[0.124s] -- Detecting CXX compiler ABI info - done
+[0.127s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.127s] -- Detecting CXX compile features
+[0.127s] -- Detecting CXX compile features - done
+[0.128s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.194s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.240s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.256s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.258s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.262s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.267s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.274s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.293s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.294s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.329s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.341s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.357s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.361s] -- Looking for pthread.h
+[0.391s] -- Looking for pthread.h - found
+[0.391s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.420s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.421s] -- Found Threads: TRUE  
+[0.442s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.455s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.491s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.491s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.492s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/siel/dynamixel_ros2_control/src/joy_controller/include>
+[0.492s] -- Configured cppcheck exclude dirs and/or files: 
+[0.492s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.492s] -- Configured cpplint exclude dirs and/or files: 
+[0.492s] -- Added test 'lint_cmake' to check CMake code style
+[0.492s] -- Added test 'uncrustify' to check C / C++ code style
+[0.492s] -- Configured uncrustify additional arguments: 
+[0.493s] -- Added test 'xmllint' to check XML markup files
+[0.493s] -- Configuring done
+[0.497s] -- Generating done
+[0.498s] -- Build files have been written to: /home/siel/dynamixel_ros2_control/build/joy_controller
+[0.504s] Invoked command in '/home/siel/dynamixel_ros2_control/build/joy_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/siel/dynamixel_ros2_control/src/joy_controller -DCMAKE_INSTALL_PREFIX=/home/siel/dynamixel_ros2_control/install/joy_controller
+[0.505s] Invoking command in '/home/siel/dynamixel_ros2_control/build/joy_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/siel/dynamixel_ros2_control/build/joy_controller -- -j32 -l32
+[0.525s] [ 50%] [32mBuilding CXX object CMakeFiles/joy_controller.dir/src/joy_controller.cpp.o[0m
+[1.782s] [100%] [32m[1mLinking CXX executable joy_controller[0m
+[1.827s] [100%] Built target joy_controller
+[1.831s] Invoked command in '/home/siel/dynamixel_ros2_control/build/joy_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/siel/dynamixel_ros2_control/build/joy_controller -- -j32 -l32
+[1.832s] Invoking command in '/home/siel/dynamixel_ros2_control/build/joy_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/siel/dynamixel_ros2_control/build/joy_controller
+[1.835s] -- Install configuration: ""
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/lib/joy_controller/joy_controller
+[1.835s] -- Set runtime path of "/home/siel/dynamixel_ros2_control/install/joy_controller/lib/joy_controller/joy_controller" to ""
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/ament_index/resource_index/package_run_dependencies/joy_controller
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/ament_index/resource_index/parent_prefix_path/joy_controller
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/environment/ament_prefix_path.sh
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/environment/ament_prefix_path.dsv
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/environment/path.sh
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/environment/path.dsv
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/local_setup.bash
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/local_setup.sh
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/local_setup.zsh
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/local_setup.dsv
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/package.dsv
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/ament_index/resource_index/packages/joy_controller
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/cmake/joy_controllerConfig.cmake
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/cmake/joy_controllerConfig-version.cmake
+[1.835s] -- Installing: /home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/package.xml
+[1.837s] Invoked command in '/home/siel/dynamixel_ros2_control/build/joy_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/siel/dynamixel_ros2_control/build/joy_controller

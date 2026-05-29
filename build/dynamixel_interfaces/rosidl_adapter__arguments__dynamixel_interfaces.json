@@ -1,0 +1,9 @@
+{
+  "package_name": "dynamixel_interfaces",
+  "non_idl_tuples": [
+    "/home/siel/dynamixel_ros2_control/src/dynamixel_interfaces:msg/DynamixelState.msg",
+    "/home/siel/dynamixel_ros2_control/src/dynamixel_interfaces:srv/GetDataFromDxl.srv",
+    "/home/siel/dynamixel_ros2_control/src/dynamixel_interfaces:srv/SetDataToDxl.srv",
+    "/home/siel/dynamixel_ros2_control/src/dynamixel_interfaces:srv/RebootDxl.srv"
+  ]
+}

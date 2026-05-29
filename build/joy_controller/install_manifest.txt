@@ -1,0 +1,16 @@
+/home/siel/dynamixel_ros2_control/install/joy_controller/lib/joy_controller/joy_controller
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/ament_index/resource_index/package_run_dependencies/joy_controller
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/ament_index/resource_index/parent_prefix_path/joy_controller
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/environment/ament_prefix_path.sh
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/environment/ament_prefix_path.dsv
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/environment/path.sh
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/environment/path.dsv
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/local_setup.bash
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/local_setup.sh
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/local_setup.zsh
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/local_setup.dsv
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/package.dsv
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/ament_index/resource_index/packages/joy_controller
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/cmake/joy_controllerConfig.cmake
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/cmake/joy_controllerConfig-version.cmake
+/home/siel/dynamixel_ros2_control/install/joy_controller/share/joy_controller/package.xml

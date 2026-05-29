@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "dynamixel_interfaces__rs",
+		"source" : "/home/siel/dynamixel_ros2_control/build/dynamixel_interfaces/dynamixel_interfaces__rs"
+	}
+}
